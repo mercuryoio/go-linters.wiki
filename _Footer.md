@@ -1,6 +1,18 @@
-# Style Guides
+# Guides
+
+* https://github.com/golang/go/wiki/CodeReviewComments
+* https://docs.sourcegraph.com/dev/background-information/languages/go
 
 # Linters
 
-# Articles
+* https://habr.com/ru/post/457970/ (in Russian)
+* https://arslan.io/2019/06/13/using-go-analysis-to-write-a-custom-linter/
 
+# Packages
+
+* https://pkg.go.dev/golang.org/x/tools/go/analysis
+* https://github.com/fatih/structtag
+
+# Our contacts
+
+https://mercuryo.io
